@@ -34,10 +34,14 @@ The system provides a centralized platform for employees to submit IT support ti
 
 - Node.js
 - Express.js
-- SQLite (Legacy)
 - PostgreSQL (Neon)
 - JWT Authentication
 - Multer
+
+### Legacy Database
+
+- SQLite
+- better-sqlite3
 
 ## Project Structure
 
@@ -87,14 +91,9 @@ npm install
 
 Create a `.env` file inside the `backend` directory.
 
-Example:
-
-```env
 PORT=5001
 JWT_SECRET=your_secure_secret_key
-```
-
-Use your own secure secret. Do not upload `.env` to GitHub.
+DATABASE_URL=your_neon_database_url
 
 ### 4. Install Frontend Dependencies
 
