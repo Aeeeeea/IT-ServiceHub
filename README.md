@@ -1,4 +1,5 @@
 # IT ServiceHub
+
 ### Help Desk & SLA Analytics System
 
 IT ServiceHub is a web-based IT Help Desk and SLA Analytics System designed to streamline IT support operations, manage service requests, and monitor Service Level Agreement (SLA) performance.
@@ -19,6 +20,7 @@ The system provides a centralized platform for employees to submit IT support ti
 ## Technology Stack
 
 ### Frontend
+
 - React
 - Vite
 - JavaScript
@@ -29,6 +31,7 @@ The system provides a centralized platform for employees to submit IT support ti
 - Axios
 
 ### Backend
+
 - Node.js
 - Express.js
 - SQLite
@@ -95,7 +98,7 @@ Use your own secure secret. Do not upload `.env` to GitHub.
 
 ### 4. Install Frontend Dependencies
 
-Open another terminal:
+Open another terminal from the project root:
 
 ```bash
 cd IT-ServiceHub/frontend
@@ -128,17 +131,14 @@ npm run dev
 
 Open the local URL displayed by Vite in your browser (usually `http://localhost:5173`).
 
-## Database
+## Database Architecture
 
-IT ServiceHub uses SQLite with `better-sqlite3` for data storage.
+IT ServiceHub currently uses **Neon PostgreSQL** as its primary database.
 
-The database file is stored in the backend directory:
+- **Neon PostgreSQL:** The active database used by the backend application through the `pg` package and `DATABASE_URL` environment variable.
+- **SQLite:** Retained legacy database implementation and local database files, using `better-sqlite3`.
 
-```text
-backend/it_servicehub.db
-```
-
-The database and uploaded files should be backed up separately when moving the application to another computer. They are not included in the Git repository.
+The current application starts after verifying its connection to Neon PostgreSQL. SQLite is preserved in the repository but is not currently configured as a selectable alternative database.
 
 ## Build Frontend
 
