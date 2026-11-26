@@ -35,6 +35,7 @@ The system provides a centralized platform for employees to submit IT support ti
 - Node.js
 - Express.js
 - SQLite
+- PostgreSQL
 - better-sqlite3
 - JWT Authentication
 - Multer
