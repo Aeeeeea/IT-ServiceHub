@@ -1,0 +1,3 @@
+.soc-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.soc-summary strong { display: block; margin-top: 8px; font-size: 30px; }
+.soc-high { padding: 3px 10px; border-radius: 99px; background: var(--danger-bg); color: var(--danger); font-weight: 700; }
